@@ -22,7 +22,7 @@ jobs:
         with:
           envs: 'SIGN_KEY REPO_NAME'
           # Minimal production release for maximum compatibility.
-          release: '15.1'
+          release: '15.2'
           usesh: true
           sync: rsync
           copyback: true
